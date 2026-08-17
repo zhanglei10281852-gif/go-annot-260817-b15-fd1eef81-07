@@ -35,7 +35,11 @@ func Do(ctx context.Context, maxAttempts int, backoff time.Duration, fn func(con
 		if attempt == maxAttempts {
 			break
 		}
-		time.Sleep(backoff)
+		select {
+		case <-ctx.Done():
+			return ctx.Err()
+		case <-time.After(backoff):
+		}
 	}
 	return errors.Join(ErrCannotRetry, lastErr)
 }
