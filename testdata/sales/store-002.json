@@ -1,0 +1,14 @@
+{
+  "store_id": "store-002",
+  "date": "2026-08-16",
+  "transactions": [
+    {
+      "id": "S3",
+      "item_sku": "bar",
+      "purity": "足金999",
+      "weight_gram": 8.0,
+      "sale_price": 5994.0,
+      "tag_price_per_gram": 749.25
+    }
+  ]
+}

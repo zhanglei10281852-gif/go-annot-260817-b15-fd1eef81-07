@@ -1,0 +1,21 @@
+{
+  "gold_price_source": "testdata/price.json",
+  "sales_dir": "testdata/sales",
+  "inventory_dir": "testdata/inventory",
+  "output_dir": "out",
+  "state_dir": "state",
+  "audit_log": "audit.log",
+  "tax_rate": 0.13,
+  "purity_factors": {
+    "足金999.9": 0.9999,
+    "足金999": 0.999,
+    "18K": 0.75
+  },
+  "trade_in_discount": 0.02,
+  "price_tag_tolerance": 5.0,
+  "price_mutation_threshold": 0.03,
+  "retry_max": 3,
+  "retry_backoff_ms": 100,
+  "dry_run": true,
+  "concurrency": 4
+}

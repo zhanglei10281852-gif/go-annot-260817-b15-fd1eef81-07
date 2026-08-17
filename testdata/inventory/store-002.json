@@ -1,0 +1,7 @@
+{
+  "store_id": "store-002",
+  "date": "2026-08-16",
+  "items": [
+    { "sku": "bar", "purity": "足金999", "weight_gram": 100.0, "book_value": 74925.0 }
+  ]
+}

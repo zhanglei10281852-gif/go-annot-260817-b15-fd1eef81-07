@@ -1,0 +1,8 @@
+{
+  "store_id": "store-001",
+  "date": "2026-08-16",
+  "items": [
+    { "sku": "necklace", "purity": "足金999", "weight_gram": 50.0, "book_value": 37000.0 },
+    { "sku": "ring", "purity": "足金999", "weight_gram": 20.0, "book_value": 15000.0 }
+  ]
+}

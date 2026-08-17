@@ -1,0 +1,6 @@
+# Generated reconciliation outputs and local state — never bake into image.
+out/
+state/
+audit.log
+*.test
+*.out

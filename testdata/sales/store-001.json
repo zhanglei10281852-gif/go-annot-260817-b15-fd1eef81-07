@@ -1,0 +1,26 @@
+{
+  "store_id": "store-001",
+  "date": "2026-08-16",
+  "transactions": [
+    {
+      "id": "S1",
+      "item_sku": "necklace",
+      "purity": "足金999",
+      "weight_gram": 10.0,
+      "sale_price": 7600.0,
+      "tag_price_per_gram": 760.0
+    },
+    {
+      "id": "S2",
+      "item_sku": "ring",
+      "purity": "足金999",
+      "weight_gram": 5.0,
+      "sale_price": 3800.0,
+      "tag_price_per_gram": 749.25,
+      "trade_in": {
+        "old_weight_gram": 3.0,
+        "conversion_price_per_gram": 720.0
+      }
+    }
+  ]
+}
